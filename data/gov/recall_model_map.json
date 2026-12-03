@@ -1203,6 +1203,24 @@
   },
   {
    "make": "CADILLAC",
+   "degem": "VISTIQ LYRIQ",
+   "token": "LYRIQ",
+   "kinuy_mishari": [
+    "LYRIQ"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "CADILLAC",
+   "degem": "VISTIQ LYRIQ",
+   "token": "VISTIQ",
+   "kinuy_mishari": [
+    "VISTIQ"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "CADILLAC",
    "degem": "XT4",
    "kinuy_mishari": [
     "XT4"
@@ -2398,6 +2416,32 @@
   },
   {
    "make": "FORD",
+   "degem": "BRONCO EDGE",
+   "token": "BRONCO",
+   "kinuy_mishari": [
+    "BRONCO"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "FORD",
+   "degem": "BRONCO EDGE",
+   "token": "EDGE",
+   "kinuy_mishari": [
+    "EDGE"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "FORD",
+   "degem": "BRONCO RAPTOR",
+   "kinuy_mishari": [
+    "BRONCO RAPTOR"
+   ],
+   "origin": "exact_normalized_equality"
+  },
+  {
+   "make": "FORD",
    "degem": "BRONCO SPORT",
    "kinuy_mishari": [
     "BRONCO SPORT"
@@ -2610,6 +2654,34 @@
   },
   {
    "make": "FORD",
+   "degem": "EXPLORER F 150 BRONCO",
+   "token": "BRONCO",
+   "kinuy_mishari": [
+    "BRONCO"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "FORD",
+   "degem": "EXPLORER F 150 BRONCO",
+   "token": "EXPLORER",
+   "kinuy_mishari": [
+    "EXPLORER"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "FORD",
+   "degem": "EXPLORER F 150 BRONCO",
+   "token": "F 150",
+   "kinuy_mishari": [
+    "F 150",
+    "F-150"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "FORD",
    "degem": "EXPLORER FOCUS PUMA KUGA",
    "token": "EXPLORER",
    "kinuy_mishari": [
@@ -2641,6 +2713,42 @@
    "token": "PUMA",
    "kinuy_mishari": [
     "PUMA"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "FORD",
+   "degem": "EXPLORER MUSTANG ESCAPE LINCOLN",
+   "token": "ESCAPE",
+   "kinuy_mishari": [
+    "ESCAPE"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "FORD",
+   "degem": "EXPLORER MUSTANG ESCAPE LINCOLN",
+   "token": "EXPLORER",
+   "kinuy_mishari": [
+    "EXPLORER"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "FORD",
+   "degem": "EXPLORER MUSTANG ESCAPE LINCOLN",
+   "token": "LINCOLN",
+   "kinuy_mishari": [
+    "LINCOLN"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "FORD",
+   "degem": "EXPLORER MUSTANG ESCAPE LINCOLN",
+   "token": "MUSTANG",
+   "kinuy_mishari": [
+    "MUSTANG"
    ],
    "origin": "exact_normalized_equality_split"
   },
@@ -3630,6 +3738,14 @@
   },
   {
    "make": "HYUNDAI",
+   "degem": "ELANTRA HYBRID",
+   "kinuy_mishari": [
+    "ELANTRA HYBRID"
+   ],
+   "origin": "exact_normalized_equality"
+  },
+  {
+   "make": "HYUNDAI",
    "degem": "ELANTRA VENUE KONA",
    "token": "ELANTRA",
    "kinuy_mishari": [
@@ -3654,6 +3770,14 @@
     "VENUE"
    ],
    "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "HYUNDAI",
+   "degem": "G90",
+   "kinuy_mishari": [
+    "G90"
+   ],
+   "origin": "exact_normalized_equality"
   },
   {
    "make": "HYUNDAI",
@@ -3828,6 +3952,14 @@
     "IONIQ 6"
    ],
    "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "HYUNDAI",
+   "degem": "IONIQ 6",
+   "kinuy_mishari": [
+    "IONIQ 6"
+   ],
+   "origin": "exact_normalized_equality"
   },
   {
    "make": "HYUNDAI",
@@ -4260,6 +4392,33 @@
   {
    "make": "JEEP",
    "degem": "GRAND CHEROKEE WRANGLER",
+   "token": "WRANGLER",
+   "kinuy_mishari": [
+    "WRANGLER"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "JEEP",
+   "degem": "GRAND CHEROKEE WRANGLER GRAND WAGONEER",
+   "token": "GRAND CHEROKEE",
+   "kinuy_mishari": [
+    "GRAND CHEROKEE"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "JEEP",
+   "degem": "GRAND CHEROKEE WRANGLER GRAND WAGONEER",
+   "token": "GRAND WAGONEER",
+   "kinuy_mishari": [
+    "GRAND WAGONEER"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "JEEP",
+   "degem": "GRAND CHEROKEE WRANGLER GRAND WAGONEER",
    "token": "WRANGLER",
    "kinuy_mishari": [
     "WRANGLER"
@@ -4736,6 +4895,14 @@
   },
   {
    "make": "LEXUS",
+   "degem": "LEXUS NX",
+   "kinuy_mishari": [
+    "LEXUS NX"
+   ],
+   "origin": "exact_normalized_equality"
+  },
+  {
+   "make": "LEXUS",
    "degem": "TX350",
    "kinuy_mishari": [
     "TX350"
@@ -4896,6 +5063,32 @@
    "degem": "GLE",
    "kinuy_mishari": [
     "GLE"
+   ],
+   "origin": "exact_normalized_equality"
+  },
+  {
+   "make": "MERCEDES-BENZ",
+   "degem": "GLS GLE",
+   "token": "GLE",
+   "kinuy_mishari": [
+    "GLE"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "MERCEDES-BENZ",
+   "degem": "GLS GLE",
+   "token": "GLS",
+   "kinuy_mishari": [
+    "GLS"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "MERCEDES-BENZ",
+   "degem": "S CLASS",
+   "kinuy_mishari": [
+    "S CLASS"
    ],
    "origin": "exact_normalized_equality"
   },
@@ -7991,6 +8184,24 @@
   },
   {
    "make": "TOYOTA",
+   "degem": "COROLLA AVENSIS",
+   "token": "AVENSIS",
+   "kinuy_mishari": [
+    "AVENSIS"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "TOYOTA",
+   "degem": "COROLLA AVENSIS",
+   "token": "COROLLA",
+   "kinuy_mishari": [
+    "COROLLA"
+   ],
+   "origin": "exact_normalized_equality_split"
+  },
+  {
+   "make": "TOYOTA",
    "degem": "COROLLA AVENSIS YARIS",
    "token": "AVENSIS",
    "kinuy_mishari": [
@@ -9381,7 +9592,7 @@
    "make": "BMW",
    "tozar_teur": "BMW",
    "degem": "3",
-   "notice_rows": 31,
+   "notice_rows": 30,
    "reason": "no_exact_catalogue_model"
   },
   {
@@ -9392,30 +9603,37 @@
    "reason": "no_exact_catalogue_model"
   },
   {
-   "make": "JEEP",
-   "tozar_teur": "JEEP",
-   "degem": "GRAND CHEROKEE GRAND CHEROKEE L",
-   "notice_rows": 18,
+   "make": "RAM",
+   "tozar_teur": "RAM",
+   "degem": "1500",
+   "notice_rows": 17,
    "reason": "no_exact_catalogue_model"
   },
   {
-   "make": "CHRYSLER",
-   "tozar_teur": "CHRYSLER",
-   "degem": "TOWN AND COUNTRY",
-   "notice_rows": 14,
+   "make": "JEEP",
+   "tozar_teur": "JEEP",
+   "degem": "GRAND CHEROKEE GRAND CHEROKEE L",
+   "notice_rows": 15,
    "reason": "no_exact_catalogue_model"
   },
   {
    "make": "BMW",
    "tozar_teur": "BMW",
    "degem": "I5 IX1 X1 X2 X5 X6 XM 5 7",
-   "notice_rows": 12,
+   "notice_rows": 13,
    "reason": "no_exact_catalogue_model"
   },
   {
    "make": "CHEVROLET",
    "tozar_teur": "CHEVROLET",
    "degem": "BOLT",
+   "notice_rows": 11,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "CHRYSLER",
+   "tozar_teur": "CHRYSLER",
+   "degem": "TOWN AND COUNTRY",
    "notice_rows": 11,
    "reason": "no_exact_catalogue_model"
   },
@@ -9437,13 +9655,6 @@
    "make": "CHEVROLET",
    "tozar_teur": "CHEVROLET",
    "degem": "SAVANA",
-   "notice_rows": 10,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "RAM",
-   "tozar_teur": "RAM",
-   "degem": "1500",
    "notice_rows": 10,
    "reason": "no_exact_catalogue_model"
   },
@@ -9476,6 +9687,20 @@
    "reason": "no_exact_catalogue_model"
   },
   {
+   "make": null,
+   "tozar_teur": "SCANIA",
+   "degem": "L P G R S",
+   "notice_rows": 8,
+   "reason": "make_unresolved"
+  },
+  {
+   "make": "RAM",
+   "tozar_teur": "RAM",
+   "degem": "2500",
+   "notice_rows": 8,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
    "make": "BMW",
    "tozar_teur": "BMW",
    "degem": "5 7",
@@ -9500,20 +9725,6 @@
    "make": "FORD",
    "tozar_teur": "FORD",
    "degem": "F 150 F 250 F 350",
-   "notice_rows": 7,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": null,
-   "tozar_teur": "SCANIA",
-   "degem": "L P G R S",
-   "notice_rows": 7,
-   "reason": "make_unresolved"
-  },
-  {
-   "make": "RAM",
-   "tozar_teur": "RAM",
-   "degem": "2500",
    "notice_rows": 7,
    "reason": "no_exact_catalogue_model"
   },
@@ -9672,6 +9883,13 @@
    "reason": "no_exact_catalogue_model"
   },
   {
+   "make": "RAM",
+   "tozar_teur": "RAM",
+   "degem": "2500 3500 4500 5500",
+   "notice_rows": 5,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
    "make": "TOYOTA",
    "tozar_teur": "TOYOTA",
    "degem": "LANDCRUISER",
@@ -9683,6 +9901,13 @@
    "tozar_teur": "TOYOTA",
    "degem": "LANDCRUISER LEXUS RX GX LX RC IS CAMRY SEQUOIA 4RUNNER FJ CRUSIER SIENNA AVALON HIGHLANDER RC IS",
    "notice_rows": 5,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "BMW",
+   "tozar_teur": "BMW",
+   "degem": "5 7 X1 X2 X5 X6 X7 XM",
+   "notice_rows": 4,
    "reason": "no_exact_catalogue_model"
   },
   {
@@ -9710,6 +9935,13 @@
    "make": "FORD",
    "tozar_teur": "FORD",
    "degem": "F 250 F 350 F 550",
+   "notice_rows": 4,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "FORD",
+   "tozar_teur": "FORD",
+   "degem": "F 350 F 550",
    "notice_rows": 4,
    "reason": "no_exact_catalogue_model"
   },
@@ -9765,7 +9997,7 @@
   {
    "make": "MERCEDES-BENZ",
    "tozar_teur": "MERCEDES BENZ",
-   "degem": "GLS GLE",
+   "degem": "GLC 254",
    "notice_rows": 4,
    "reason": "no_exact_catalogue_model"
   },
@@ -9807,13 +10039,6 @@
   {
    "make": "RAM",
    "tozar_teur": "RAM",
-   "degem": "2500 3500 4500 5500",
-   "notice_rows": 4,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "RAM",
-   "tozar_teur": "RAM",
    "degem": "3500 2500 1500",
    "notice_rows": 4,
    "reason": "no_exact_catalogue_model"
@@ -9836,6 +10061,13 @@
    "make": "TOYOTA",
    "tozar_teur": "TOYOTA",
    "degem": "RAV4 YARIS HI LUX",
+   "notice_rows": 4,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "VOLVO",
+   "tozar_teur": "VOLVO",
+   "degem": "EX30",
    "notice_rows": 4,
    "reason": "no_exact_catalogue_model"
   },
@@ -9877,14 +10109,14 @@
   {
    "make": "BMW",
    "tozar_teur": "BMW",
-   "degem": "5 7 X1 X2 X5 X6 X7 XM",
+   "degem": "G310GS G310R",
    "notice_rows": 3,
    "reason": "no_exact_catalogue_model"
   },
   {
    "make": "BMW",
    "tozar_teur": "BMW",
-   "degem": "G310GS G310R",
+   "degem": "I5 I7 M5",
    "notice_rows": 3,
    "reason": "no_exact_catalogue_model"
   },
@@ -9975,13 +10207,6 @@
   {
    "make": "FORD",
    "tozar_teur": "FORD",
-   "degem": "F 350 F 550",
-   "notice_rows": 3,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "FORD",
-   "tozar_teur": "FORD",
    "degem": "F550",
    "notice_rows": 3,
    "reason": "no_exact_catalogue_model"
@@ -10045,6 +10270,13 @@
   {
    "make": "LEXUS",
    "tozar_teur": "LEXUS",
+   "degem": "NX",
+   "notice_rows": 3,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "LEXUS",
+   "tozar_teur": "LEXUS",
    "degem": "RX NX",
    "notice_rows": 3,
    "reason": "no_exact_catalogue_model"
@@ -10060,20 +10292,6 @@
    "make": "MERCEDES-BENZ",
    "tozar_teur": "MERCEDES BENZ",
    "degem": "EQE GLC C",
-   "notice_rows": 3,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "MERCEDES-BENZ",
-   "tozar_teur": "MERCEDES BENZ",
-   "degem": "GLC 254",
-   "notice_rows": 3,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "MERCEDES-BENZ",
-   "tozar_teur": "MERCEDES BENZ",
-   "degem": "GLE GLS 167",
    "notice_rows": 3,
    "reason": "no_exact_catalogue_model"
   },
@@ -10178,13 +10396,6 @@
   {
    "make": "ALFA ROMEO",
    "tozar_teur": "ALFA ROMEO",
-   "degem": "GIULIA QV",
-   "notice_rows": 2,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "ALFA ROMEO",
-   "tozar_teur": "ALFA ROMEO",
    "degem": "JUNIOR MHEV",
    "notice_rows": 2,
    "reason": "no_exact_catalogue_model"
@@ -10235,13 +10446,6 @@
    "make": "BMW",
    "tozar_teur": "BMW",
    "degem": "I20 IX",
-   "notice_rows": 2,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "BMW",
-   "tozar_teur": "BMW",
-   "degem": "I5 I7 M5",
    "notice_rows": 2,
    "reason": "no_exact_catalogue_model"
   },
@@ -10372,13 +10576,6 @@
    "reason": "no_exact_catalogue_model"
   },
   {
-   "make": "CITROEN",
-   "tozar_teur": "CITROEN",
-   "degem": "BERLINGO C4 C4SPACETOURER C5AIRCROSS JUMPY",
-   "notice_rows": 2,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
    "make": "DODGE",
    "tozar_teur": "DODGE",
    "degem": "JOURNEY",
@@ -10459,6 +10656,13 @@
    "make": "FORD",
    "tozar_teur": "FORD",
    "degem": "F250 F350",
+   "notice_rows": 2,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "FORD",
+   "tozar_teur": "FORD",
+   "degem": "FOCUS CONNECT",
    "notice_rows": 2,
    "reason": "no_exact_catalogue_model"
   },
@@ -10549,13 +10753,6 @@
   {
    "make": "LEXUS",
    "tozar_teur": "LEXUS",
-   "degem": "NX",
-   "notice_rows": 2,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "LEXUS",
-   "tozar_teur": "LEXUS",
    "degem": "RC200T IS300H GS300H GS250 GS450H RC F",
    "notice_rows": 2,
    "reason": "no_exact_catalogue_model"
@@ -10640,7 +10837,7 @@
   {
    "make": "MERCEDES-BENZ",
    "tozar_teur": "MERCEDES BENZ",
-   "degem": "G CLASS 465",
+   "degem": "GLE GLS 167",
    "notice_rows": 2,
    "reason": "no_exact_catalogue_model"
   },
@@ -10725,6 +10922,13 @@
    "make": null,
    "tozar_teur": "HONDA MOTORCYCLES",
    "degem": "CB1000",
+   "notice_rows": 2,
+   "reason": "make_unresolved"
+  },
+  {
+   "make": null,
+   "tozar_teur": "HONDA MOTORCYCLES",
+   "degem": "CLA CMX 500",
    "notice_rows": 2,
    "reason": "make_unresolved"
   },
@@ -10927,6 +11131,13 @@
   {
    "make": "TOYOTA",
    "tozar_teur": "TOYOTA",
+   "degem": "COROLLA YARIS AVENSIS SIENNA AURIS RAV4 HI LUX",
+   "notice_rows": 2,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "TOYOTA",
+   "tozar_teur": "TOYOTA",
    "degem": "LANDCRUISER SEQUOIA TUNDRA",
    "notice_rows": 2,
    "reason": "no_exact_catalogue_model"
@@ -11004,13 +11215,6 @@
   {
    "make": "VOLVO",
    "tozar_teur": "VOLVO",
-   "degem": "EX30",
-   "notice_rows": 2,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "VOLVO",
-   "tozar_teur": "VOLVO",
    "degem": "FH4",
    "notice_rows": 2,
    "reason": "no_exact_catalogue_model"
@@ -11027,6 +11231,13 @@
    "tozar_teur": "VOLVO",
    "degem": "V60 S60 S90 XC60 XC90",
    "notice_rows": 2,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "ALFA ROMEO",
+   "tozar_teur": "ALFA ROMEO",
+   "degem": "GIULIA QV",
+   "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
   {
@@ -11550,6 +11761,13 @@
   {
    "make": "BMW",
    "tozar_teur": "BMW",
+   "degem": "MOTORRD S1000RR",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "BMW",
+   "tozar_teur": "BMW",
    "degem": "R 1300 GS",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
@@ -11585,6 +11803,13 @@
   {
    "make": "BMW",
    "tozar_teur": "BMW",
+   "degem": "R18",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "BMW",
+   "tozar_teur": "BMW",
    "degem": "S1000",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
@@ -11600,6 +11825,13 @@
    "make": "BMW",
    "tozar_teur": "BMW",
    "degem": "S1000R S1000XR",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "BMW",
+   "tozar_teur": "BMW",
+   "degem": "X1 X2 X5 X6 X7 XM 5 7",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -11628,6 +11860,13 @@
    "make": "BMW",
    "tozar_teur": "BMW",
    "degem": "X1 X5 X6 X5M X6M M4 M2 1 2 3 4 5 6",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "BMW",
+   "tozar_teur": "BMW",
+   "degem": "X1 X5 X6 XM IX1 I7 7",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -11670,6 +11909,13 @@
    "make": "BMW",
    "tozar_teur": "BMW",
    "degem": "X5 3 5",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "BMW",
+   "tozar_teur": "BMW",
+   "degem": "X5 4",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -11942,6 +12188,13 @@
   {
    "make": "CITROEN",
    "tozar_teur": "CITROEN",
+   "degem": "BERLINGO C4 C4SPACETOURER C5AIRCROSS JUMPY",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "CITROEN",
+   "tozar_teur": "CITROEN",
    "degem": "C4 CAX BERLINGO",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
@@ -12194,6 +12447,13 @@
   {
    "make": "FORD",
    "tozar_teur": "FORD",
+   "degem": "F 250 F 350 F 450 F 550 F 600",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "FORD",
+   "tozar_teur": "FORD",
    "degem": "F 250 F 550",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
@@ -12264,6 +12524,13 @@
   {
    "make": "FORD",
    "tozar_teur": "FORD",
+   "degem": "KUGA PHEV",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "FORD",
+   "tozar_teur": "FORD",
    "degem": "LAGACY",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
@@ -12279,6 +12546,13 @@
    "make": "FORD",
    "tozar_teur": "FORD",
    "degem": "LINCOLN AVIATOR",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "FORD",
+   "tozar_teur": "FORD",
+   "degem": "LINCOLN F 350",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -12621,6 +12895,13 @@
   {
    "make": "HYUNDAI",
    "tozar_teur": "HYUNDAI",
+   "degem": "GV70 GV80 G80 G90",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "HYUNDAI",
+   "tozar_teur": "HYUNDAI",
    "degem": "I800 H1",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
@@ -12664,6 +12945,13 @@
    "make": "HYUNDAI",
    "tozar_teur": "HYUNDAI",
    "degem": "SANTA FE DM",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "HYUNDAI",
+   "tozar_teur": "HYUNDAI",
+   "degem": "SANTA FE MX5 SANTA FE HYBRID",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -12720,6 +13008,13 @@
    "make": "IVECO",
    "tozar_teur": "IVECO",
    "degem": "S WAY X WAY",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "IVECO",
+   "tozar_teur": "IVECO",
+   "degem": "S WAY X WAY T WAY",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -12790,13 +13085,6 @@
    "make": "JEEP",
    "tozar_teur": "JEEP",
    "degem": "GRAND CHEROKEE L",
-   "notice_rows": 1,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "JEEP",
-   "tozar_teur": "JEEP",
-   "degem": "GRAND CHEROKEE L GRAND CHEROKEE",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -12936,6 +13224,13 @@
   {
    "make": "LEXUS",
    "tozar_teur": "LEXUS",
+   "degem": "IS",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "LEXUS",
+   "tozar_teur": "LEXUS",
    "degem": "IS GS LS",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
@@ -12958,20 +13253,6 @@
    "make": "LEXUS",
    "tozar_teur": "LEXUS",
    "degem": "LEXUS",
-   "notice_rows": 1,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "LEXUS",
-   "tozar_teur": "LEXUS",
-   "degem": "LEXUS NX",
-   "notice_rows": 1,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "LEXUS",
-   "tozar_teur": "LEXUS",
-   "degem": "LM",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -13181,6 +13462,13 @@
   {
    "make": "MERCEDES-BENZ",
    "tozar_teur": "MERCEDES BENZ",
+   "degem": "167 213 223 238 257 290",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "MERCEDES-BENZ",
+   "tozar_teur": "MERCEDES BENZ",
    "degem": "205 213 238",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
@@ -13217,6 +13505,13 @@
    "make": "MERCEDES-BENZ",
    "tozar_teur": "MERCEDES BENZ",
    "degem": "ACTROS AROCS E ACTROS EURO 6",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "MERCEDES-BENZ",
+   "tozar_teur": "MERCEDES BENZ",
+   "degem": "ACTROS E ACTROS EURO 6 AROCS",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -13377,7 +13672,21 @@
   {
    "make": "MERCEDES-BENZ",
    "tozar_teur": "MERCEDES BENZ",
+   "degem": "G CLASS 465",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "MERCEDES-BENZ",
+   "tozar_teur": "MERCEDES BENZ",
    "degem": "GC C E SL CLE GLC SQE SUV EQE EQS SUV",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "MERCEDES-BENZ",
+   "tozar_teur": "MERCEDES BENZ",
+   "degem": "GLB CLA",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -13448,13 +13757,6 @@
    "make": "MERCEDES-BENZ",
    "tozar_teur": "MERCEDES BENZ",
    "degem": "S 223",
-   "notice_rows": 1,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "MERCEDES-BENZ",
-   "tozar_teur": "MERCEDES BENZ",
-   "degem": "S CLASS",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -13895,13 +14197,6 @@
   {
    "make": null,
    "tozar_teur": "HONDA MOTORCYCLES",
-   "degem": "CLA CMX 500",
-   "notice_rows": 1,
-   "reason": "make_unresolved"
-  },
-  {
-   "make": null,
-   "tozar_teur": "HONDA MOTORCYCLES",
    "degem": "CMX1100",
    "notice_rows": 1,
    "reason": "make_unresolved"
@@ -14323,6 +14618,13 @@
    "make": null,
    "tozar_teur": "DUCATI",
    "degem": "MONSTER 821 1200",
+   "notice_rows": 1,
+   "reason": "make_unresolved"
+  },
+  {
+   "make": null,
+   "tozar_teur": "BMC",
+   "degem": "MOTTORAD F800R F900XR F800GS F900GS",
    "notice_rows": 1,
    "reason": "make_unresolved"
   },
@@ -14860,6 +15162,13 @@
   },
   {
    "make": null,
+   "tozar_teur": "GAS GAS",
+   "degem": "TC FC",
+   "notice_rows": 1,
+   "reason": "make_unresolved"
+  },
+  {
+   "make": null,
    "tozar_teur": "HUSQVARNA",
    "degem": "TE FE",
    "notice_rows": 1,
@@ -14932,6 +15241,13 @@
    "make": null,
    "tozar_teur": "YAMAHA",
    "degem": "TMAX 530 XP530",
+   "notice_rows": 1,
+   "reason": "make_unresolved"
+  },
+  {
+   "make": null,
+   "tozar_teur": "YAMAHA",
+   "degem": "TRACER 9 YAMAHA MT09",
    "notice_rows": 1,
    "reason": "make_unresolved"
   },
@@ -15379,6 +15695,13 @@
   {
    "make": "SEAT",
    "tozar_teur": "SEAT",
+   "degem": "COPRA BORN",
+   "notice_rows": 1,
+   "reason": "no_exact_catalogue_model"
+  },
+  {
+   "make": "SEAT",
+   "tozar_teur": "SEAT",
    "degem": "IBIZA J6",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
@@ -15498,7 +15821,7 @@
   {
    "make": "TESLA",
    "tozar_teur": "TESLA",
-   "degem": "Mןהול 3 Pעוםיץם",
+   "degem": "MODEL 3 PREMIUM",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -15534,13 +15857,6 @@
    "make": "TOYOTA",
    "tozar_teur": "TOYOTA",
    "degem": "COROLLA AVENSIS AURIS AVENSIS VERSO YARIS LEXUS",
-   "notice_rows": 1,
-   "reason": "no_exact_catalogue_model"
-  },
-  {
-   "make": "TOYOTA",
-   "tozar_teur": "TOYOTA",
-   "degem": "COROLLA YARIS AVENSIS SIENNA AURIS RAV4 HI LUX",
    "notice_rows": 1,
    "reason": "no_exact_catalogue_model"
   },
@@ -15965,5 +16281,5 @@
    "reason": "no_exact_catalogue_model"
   }
  ],
- "split_degems": 266
+ "split_degems": 7
 }
