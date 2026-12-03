@@ -1,25 +1,25 @@
 {
  "version": "gov-manifest-v1",
- "built_at": "2026-10-09T19:48:38+00:00",
- "run_url": "https://github.com/giladscore494/tripy/actions/runs/37981588729",
+ "built_at": "2026-12-03T05:02:23+00:00",
+ "run_url": "https://github.com/giladscore494/tripy/actions/runs/47038266301",
  "config_version": "gov-datasets-v1",
  "ingestion_version": "gov-ingestion-v1",
  "datasets": {
   "new_car_prices": {
    "file": "new_car_prices.sqlite.gz",
-   "sha256": "f2cd4060c37f9203f2dfa1df9e2a2120b9548adec0c11ce6a1d58bb1d481a995",
-   "bytes": 1541275,
-   "rows": 101824,
+   "sha256": "b1a0bf3aa6598cad335f71221f2eee302198c8003b96c88c4b836c8adbb750f5",
+   "bytes": 1563463,
+   "rows": 102830,
    "resources": [
     {
      "resource_id": "39f455bf-6db0-4926-859d-017f34eacbcb",
      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=39f455bf-6db0-4926-859d-017f34eacbcb",
-     "downloaded_at": "2026-10-09T19:48:23+00:00",
-     "source_last_modified": "2026-10-09T02:35:44.381052",
+     "downloaded_at": "2026-12-03T05:02:04+00:00",
+     "source_last_modified": "2026-12-03T03:36:08.521359",
      "license": "Other (Open)",
-     "row_count": 101824,
+     "row_count": 102830,
      "file_size": null,
-     "sha256": "e8fe1d4bccfe38832062b9ff7ae00e249a78a105747811e3a4c64cd0349e6fbe",
+     "sha256": "d27e9ffd86e7e9a404390cd5238223b38c17b6a89bc3fbb5da52833770aa50bb",
      "schema_hash": "b13e47f580829156d5b8a0d9ad32f581b37f23c15b021a422758a94c6beef5d4",
      "ingestion_version": "gov-ingestion-v1",
      "role": "prices",
@@ -39,7 +39,7 @@
       "mehir",
       "kinuy_mishari"
      ],
-     "datastore_total": 101824,
+     "datastore_total": 102830,
      "total_was_estimated": true,
      "total_check": "estimate_within_2pct",
      "file_attempt": {
@@ -52,28 +52,28 @@
     }
    ],
    "stats": {
-    "rows": 101824,
+    "rows": 102830,
     "unkeyed_rows": 0,
     "unkeyed_codes": 0,
-    "keys": 100869,
+    "keys": 101868,
     "distinct_price_buckets": {
-     "1": 99978,
-     "2-3": 891,
+     "1": 100971,
+     "2-3": 897,
      ">3": 0
     },
-    "multi_name_keys": 698,
+    "multi_name_keys": 702,
     "model_resolution": {
      "pairs": {
-      "kinuy_mishari": 67582,
+      "kinuy_mishari": 68166,
       "single_name_key": 1,
       "price_model_ambiguous": 0
      },
      "vehicles": {
-      "kinuy_mishari": 4185627,
-      "single_name_key": 91,
+      "kinuy_mishari": 4206350,
+      "single_name_key": 90,
       "price_model_ambiguous": 0
      },
-     "pairs_total": 67583,
+     "pairs_total": 68167,
      "share": {
       "kinuy_mishari": 1.0,
       "single_name_key": 0.0,
@@ -82,8 +82,8 @@
     },
     "registry_join": {
      "matched": 67305,
-     "unmatched": 33564,
-     "pct": 66.7
+     "unmatched": 34563,
+     "pct": 66.1
     },
     "multi_price_examples": [
      {
@@ -330,35 +330,35 @@
    },
    "licence": "Other (Open)",
    "stated_licence": "Other (Open)",
-   "attribution": "מקור: משרד התחבורה והבטיחות בדרכים, data.gov.il — מחירון רכב חדש (39f455bf-6db0-4926-859d-017f34eacbcb), נכון ל-2026-10-09",
+   "attribution": "מקור: משרד התחבורה והבטיחות בדרכים, data.gov.il — מחירון רכב חדש (39f455bf-6db0-4926-859d-017f34eacbcb), נכון ל-2026-12-03",
    "title": "New-car price list",
    "title_he": "מחירון רכב חדש",
    "ministry": "Ministry of Transport and Road Safety",
-   "built_at": "2026-10-09T19:48:22+00:00",
-   "run_url": "https://github.com/giladscore494/tripy/actions/runs/37981588729",
+   "built_at": "2026-12-03T05:02:03+00:00",
+   "run_url": "https://github.com/giladscore494/tripy/actions/runs/47038266301",
    "build_status": "built",
    "source": "gov_new_car_prices",
    "last_attempt": {
-    "at": "2026-10-09T19:48:22+00:00",
+    "at": "2026-12-03T05:02:03+00:00",
     "status": "built",
-    "run_url": "https://github.com/giladscore494/tripy/actions/runs/37981588729"
+    "run_url": "https://github.com/giladscore494/tripy/actions/runs/47038266301"
    }
   },
   "recall_notices": {
    "file": "recall_notices.sqlite.gz",
-   "sha256": "b86f193143a6080f8faf956cdbd9323bdfec2a245e8cbf05373373e48f2d366c",
-   "bytes": 241213,
-   "rows": 3628,
+   "sha256": "65c1aefbe4d7c60eeb4c1a5ceadf83ffff54f75134cc7dec2372648903bfe080",
+   "bytes": 244117,
+   "rows": 3674,
    "resources": [
     {
      "resource_id": "2c33523f-87aa-44ec-a736-edbb0a82975e",
      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=2c33523f-87aa-44ec-a736-edbb0a82975e",
-     "downloaded_at": "2026-10-09T19:48:35+00:00",
-     "source_last_modified": "2026-10-09T02:35:29.070580",
+     "downloaded_at": "2026-12-03T05:02:18+00:00",
+     "source_last_modified": "2026-12-03T03:35:51.688082",
      "license": "Creative Commons Attribution",
-     "row_count": 3628,
+     "row_count": 3674,
      "file_size": null,
-     "sha256": "ae44430c0ae4299d094619e8a09fa6cba7e0570750fe6e5d6af0d9432a41d290",
+     "sha256": "143d908090ef8ecd463181253cd3cb5fc7c48ef44ade26ebd0a24797718dd694",
      "schema_hash": "ca749ab5a3b6eed071fb732753fc4ef3b971ffddd3b5a05a556f4efc841f3154",
      "ingestion_version": "gov-ingestion-v1",
      "role": "recalls",
@@ -383,7 +383,7 @@
       "TELEPHONE",
       "WEBSITE"
      ],
-     "datastore_total": 3628,
+     "datastore_total": 3674,
      "total_was_estimated": false,
      "total_check": "exact_total",
      "file_attempt": {
@@ -396,21 +396,21 @@
     }
    ],
    "stats": {
-    "rows": 3628,
-    "distinct_rows": 3628,
-    "recall_ids": 3628,
+    "rows": 3674,
+    "distinct_rows": 3674,
+    "recall_ids": 3674,
     "tozar_cd_agreement": {
-     "codes": 84,
+     "codes": 85,
      "agreeing": 0,
      "rate": 0.0
     },
     "tozar_cd_used_as_key": false,
-    "map_entries": 1075,
-    "unresolved_models": 941,
-    "map_entries_before_split": 341,
-    "split_entries": 734,
-    "split_degems": 266,
-    "unresolved_before_split": 1207,
+    "map_entries": 1099,
+    "unresolved_models": 956,
+    "map_entries_before_split": 347,
+    "split_entries": 752,
+    "split_degems": 7,
+    "unresolved_before_split": 963,
     "tozar_cd_disagreeing_sample": [
      {
       "tozar_cd": 1,
@@ -453,6 +453,15 @@
        "BENTLEY"
       ],
       "registry_names": []
+     },
+     {
+      "tozar_cd": 8,
+      "notice_makes": [
+       "unresolved"
+      ],
+      "registry_names": [
+       "אל.טי.איי."
+      ]
      },
      {
       "tozar_cd": 9,
@@ -550,39 +559,491 @@
        "HYUNDAI"
       ],
       "registry_names": []
-     },
-     {
-      "tozar_cd": 27,
-      "notice_makes": [
-       "unresolved"
-      ],
-      "registry_names": []
      }
     ]
    },
    "licence": "Creative Commons Attribution",
    "stated_licence": "CC BY",
-   "attribution": "מקור: משרד התחבורה והבטיחות בדרכים, data.gov.il — קריאות שירות (ריקול) (2c33523f-87aa-44ec-a736-edbb0a82975e), נכון ל-2026-10-09. רישיון CC BY",
+   "attribution": "מקור: משרד התחבורה והבטיחות בדרכים, data.gov.il — קריאות שירות (ריקול) (2c33523f-87aa-44ec-a736-edbb0a82975e), נכון ל-2026-12-03. רישיון CC BY",
    "title": "Vehicle recall notices",
    "title_he": "קריאות שירות (ריקול)",
    "ministry": "Ministry of Transport and Road Safety",
-   "built_at": "2026-10-09T19:48:34+00:00",
-   "run_url": "https://github.com/giladscore494/tripy/actions/runs/37981588729",
+   "built_at": "2026-12-03T05:02:18+00:00",
+   "run_url": "https://github.com/giladscore494/tripy/actions/runs/47038266301",
    "build_status": "built",
    "source": "gov_recall_notices",
    "last_attempt": {
-    "at": "2026-10-09T19:48:34+00:00",
+    "at": "2026-12-03T05:02:18+00:00",
     "status": "built",
-    "run_url": "https://github.com/giladscore494/tripy/actions/runs/37981588729"
+    "run_url": "https://github.com/giladscore494/tripy/actions/runs/47038266301"
    }
   },
   "road_survival": {
+   "file": "road_survival.sqlite.gz",
+   "sha256": "749fd2cc0833eb0756b9c89dc51a479f121d9393aaae67da5d8cffd759efbddb",
+   "bytes": 1647778,
+   "rows": 6617875,
+   "resources": [
+    {
+     "resource_id": "851ecab1-0622-4dbe-a6c7-f950cf82abf9",
+     "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=851ecab1-0622-4dbe-a6c7-f950cf82abf9",
+     "downloaded_at": "2026-12-03T04:51:31+00:00",
+     "source_last_modified": "2026-12-03T03:35:12.849645",
+     "license": "Other (Open)",
+     "row_count": 1240072,
+     "file_size": null,
+     "sha256": "45b3269e7d877e969e61d03323488ad47fe92c473af2c3c23541d2469bcff6a0",
+     "schema_hash": "e4ac4bd39c0c76f878c6fa1858bd5a63742f634b5fc66dc3e69f301e6b057180",
+     "ingestion_version": "gov-ingestion-v1",
+     "role": "cancelled",
+     "format": "CSV",
+     "package_title": "כלי רכב שירדו מהכביש ובסטטוס ביטול סופי",
+     "organization": "משרד התחבורה והבטיחות בדרכים",
+     "access_method": "datastore_api",
+     "schema": [
+      "mispar_rechev",
+      "tozeret_cd",
+      "tozeret_nm",
+      "degem_cd",
+      "degem_nm",
+      "sug_rechev_cd",
+      "sug_rechev_nm",
+      "moed_aliya_lakvish",
+      "bitul_dt",
+      "misgeret",
+      "tozar_manoa",
+      "degem_manoa",
+      "mispar_manoa",
+      "mishkal_kolel",
+      "ramat_gimur",
+      "ramat_eivzur_betihuty",
+      "kvutzat_zihum",
+      "shnat_yitzur",
+      "baalut",
+      "tzeva_rechev",
+      "zmig_kidmi",
+      "zmig_ahori",
+      "sug_delek_nm",
+      "horaat_rishum",
+      "kinuy_mishari"
+     ],
+     "datastore_total": 1240072,
+     "total_was_estimated": true,
+     "total_check": "estimate_within_2pct",
+     "file_attempt": {
+      "http_status": 302,
+      "redirect_host": "accounts.google.com",
+      "host": "e.data.gov.il",
+      "reason": "resource_unavailable",
+      "detail": "download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused"
+     }
+    },
+    {
+     "resource_id": "4e6b9724-4c1e-43f0-909a-154d4cc4e046",
+     "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=4e6b9724-4c1e-43f0-909a-154d4cc4e046",
+     "downloaded_at": "2026-12-03T04:53:29+00:00",
+     "source_last_modified": "2021-11-01T11:07:35.917770",
+     "license": "Other (Open)",
+     "row_count": 670293,
+     "file_size": null,
+     "sha256": "07c83f40530dc0da933bb644a209a960588dc5e3007d134b1a3bf9f3850298eb",
+     "schema_hash": "e4ac4bd39c0c76f878c6fa1858bd5a63742f634b5fc66dc3e69f301e6b057180",
+     "ingestion_version": "gov-ingestion-v1",
+     "role": "cancelled",
+     "format": "CSV",
+     "package_title": "כלי רכב שירדו מהכביש ובסטטוס ביטול סופי",
+     "organization": "משרד התחבורה והבטיחות בדרכים",
+     "access_method": "datastore_api",
+     "schema": [
+      "mispar_rechev",
+      "tozeret_cd",
+      "tozeret_nm",
+      "degem_cd",
+      "degem_nm",
+      "sug_rechev_cd",
+      "sug_rechev_nm",
+      "moed_aliya_lakvish",
+      "bitul_dt",
+      "misgeret",
+      "tozar_manoa",
+      "degem_manoa",
+      "mispar_manoa",
+      "mishkal_kolel",
+      "ramat_gimur",
+      "ramat_eivzur_betihuty",
+      "kvutzat_zihum",
+      "shnat_yitzur",
+      "baalut",
+      "tzeva_rechev",
+      "zmig_kidmi",
+      "zmig_ahori",
+      "sug_delek_nm",
+      "horaat_rishum",
+      "kinuy_mishari"
+     ],
+     "datastore_total": 670293,
+     "total_was_estimated": true,
+     "total_check": "estimate_within_2pct",
+     "file_attempt": {
+      "http_status": 302,
+      "redirect_host": "accounts.google.com",
+      "host": "e.data.gov.il",
+      "reason": "resource_unavailable",
+      "detail": "download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused"
+     }
+    },
+    {
+     "resource_id": "ec8cbc34-72e1-4b69-9c48-22821ba0bd6c",
+     "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=ec8cbc34-72e1-4b69-9c48-22821ba0bd6c",
+     "downloaded_at": "2026-12-03T04:54:27+00:00",
+     "source_last_modified": "2023-05-02T04:26:32.042795",
+     "license": "Other (Open)",
+     "row_count": 499791,
+     "file_size": null,
+     "sha256": "92f5d17ab3201de5bb1951e956d04e6e19fc415f9148d009e58d3104c3b73618",
+     "schema_hash": "e4ac4bd39c0c76f878c6fa1858bd5a63742f634b5fc66dc3e69f301e6b057180",
+     "ingestion_version": "gov-ingestion-v1",
+     "role": "cancelled",
+     "format": "CSV",
+     "package_title": "כלי רכב שירדו מהכביש ובסטטוס ביטול סופי",
+     "organization": "משרד התחבורה והבטיחות בדרכים",
+     "access_method": "datastore_api",
+     "schema": [
+      "mispar_rechev",
+      "tozeret_cd",
+      "tozeret_nm",
+      "degem_cd",
+      "degem_nm",
+      "sug_rechev_cd",
+      "sug_rechev_nm",
+      "moed_aliya_lakvish",
+      "bitul_dt",
+      "misgeret",
+      "tozar_manoa",
+      "degem_manoa",
+      "mispar_manoa",
+      "mishkal_kolel",
+      "ramat_gimur",
+      "ramat_eivzur_betihuty",
+      "kvutzat_zihum",
+      "shnat_yitzur",
+      "baalut",
+      "tzeva_rechev",
+      "zmig_kidmi",
+      "zmig_ahori",
+      "sug_delek_nm",
+      "horaat_rishum",
+      "kinuy_mishari"
+     ],
+     "datastore_total": 499791,
+     "total_was_estimated": true,
+     "total_check": "estimate_within_2pct",
+     "file_attempt": {
+      "http_status": 302,
+      "redirect_host": "accounts.google.com",
+      "host": "e.data.gov.il",
+      "reason": "resource_unavailable",
+      "detail": "download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused"
+     }
+    },
+    {
+     "resource_id": "053cea08-09bc-40ec-8f7a-156f0677aff3",
+     "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=053cea08-09bc-40ec-8f7a-156f0677aff3",
+     "downloaded_at": "2026-12-03T04:55:07+00:00",
+     "source_last_modified": "2026-12-03T03:37:23.610988",
+     "license": "Other (Open)",
+     "row_count": 4207719,
+     "file_size": null,
+     "sha256": "2c8031d24e9049ad5c0ac527d4e1e47dc62e90ec8d7e7e9c61a543bdb26dfab1",
+     "schema_hash": "d204620964970bba8b5491f1892101f977ce2274ed0912f8749d5318259b9dbd",
+     "ingestion_version": "gov-ingestion-v1",
+     "role": "active",
+     "format": "CSV",
+     "package_title": "מספרי רישוי של כלי רכב פרטיים ומסחריים",
+     "organization": "משרד התחבורה והבטיחות בדרכים",
+     "access_method": "datastore_api",
+     "schema": [
+      "mispar_rechev",
+      "tozeret_cd",
+      "sug_degem",
+      "tozeret_nm",
+      "degem_cd",
+      "degem_nm",
+      "ramat_gimur",
+      "ramat_eivzur_betihuty",
+      "kvutzat_zihum",
+      "shnat_yitzur",
+      "degem_manoa",
+      "mivchan_acharon_dt",
+      "tokef_dt",
+      "baalut",
+      "misgeret",
+      "tzeva_cd",
+      "tzeva_rechev",
+      "zmig_kidmi",
+      "zmig_ahori",
+      "sug_delek_nm",
+      "horaat_rishum",
+      "moed_aliya_lakvish",
+      "kinuy_mishari"
+     ],
+     "datastore_total": 4207002,
+     "total_was_estimated": true,
+     "total_check": "estimate_within_2pct",
+     "file_attempt": {
+      "http_status": 302,
+      "redirect_host": "accounts.google.com",
+      "host": "e.data.gov.il",
+      "reason": "resource_unavailable",
+      "detail": "download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused"
+     }
+    }
+   ],
+   "stats": {
+    "rows": {
+     "active": 4207719,
+     "cancelled": 2410156
+    },
+    "unkeyed": {
+     "active": 0,
+     "cancelled": 208082
+    },
+    "unkeyed_by_reason": {
+     "no_tozeret_cd": 2,
+     "degem_nm_ambiguous": 19426,
+     "degem_nm_unknown": 188654
+    },
+    "keyed_via_degem_nm": 83683,
+    "shnat_yitzur_coverage": 1.0,
+    "cohort_basis": "shnat_yitzur",
+    "cohorts": 78434,
+    "cohorts_with_survival": 4942,
+    "withheld": {
+     "placeholder_model_code": 1627,
+     "small_cohort": 70971,
+     "left_truncated": 326,
+     "unkeyed_cancellations": 567,
+     "undated_cancellations": 1
+    },
+    "reference_year": 2026,
+    "active_in_withheld": {
+     "placeholder_model_code": 0,
+     "small_cohort": 996011,
+     "left_truncated": 2954,
+     "unkeyed_cancellations": 145951,
+     "undated_cancellations": 201
+    },
+    "active_share_in_withheld": {
+     "placeholder_model_code": 0.0,
+     "small_cohort": 0.2367,
+     "left_truncated": 0.0007,
+     "unkeyed_cancellations": 0.0347,
+     "undated_cancellations": 0.0
+    },
+    "active_in_cohorts": 4207719,
+    "zero_active_cohorts_served": 73,
+    "degem_nm_placeholder": {
+     "before_2000": 492148,
+     "from_2000": 24837
+    },
+    "exclusion": "Inactive vehicles that were not finally cancelled are excluded: the cohort is active + finally cancelled vehicles of the same key.",
+    "via_degem_nm_share_per_cohort": {
+     "n": 38064,
+     "p10": 0.0,
+     "p50": 0.0,
+     "p90": 0.0
+    },
+    "share_by_10_model_years_2005_2014": {
+     "n": 1416,
+     "p10": 0.052,
+     "p50": 0.1171,
+     "p90": 0.2962
+    },
+    "active_without_year": 0,
+    "cancelled_without_year": 0,
+    "bad_dates": 748,
+    "undated_cohorts": 1,
+    "unkeyed_cohorts": 567,
+    "coverage_start": 2000,
+    "guard_due_to_placeholder_from_2000": 73,
+    "resources": {
+     "851ecab1-0622-4dbe-a6c7-f950cf82abf9": {
+      "role": "cancelled",
+      "rows": 1240072,
+      "keyed_directly": 1061218,
+      "keyed_via_degem_nm": 47776,
+      "unkeyed": 86951,
+      "unkeyed_share": 0.0701,
+      "unkeyed_by_reason": {
+       "degem_nm_ambiguous": 4982,
+       "degem_nm_unknown": 81969
+      },
+      "unkeyed_code_patterns": [],
+      "degem_nm_placeholder": {
+       "before_2000": 34607,
+       "from_2000": 9520
+      },
+      "checked": {
+       "shnat_yitzur": {
+        "parsed_share": 1.0,
+        "unparsed_patterns": []
+       },
+       "bitul_dt": {
+        "parsed_share": 1.0,
+        "unparsed_patterns": []
+       }
+      },
+      "moed_aliya_lakvish": {
+       "filled_share": 0.4686,
+       "parsed_share": 0.0,
+       "patterns": [
+        [
+         "9999",
+         581040
+        ]
+       ]
+      },
+      "age_years": {
+       "n": 1240072,
+       "p10": 5,
+       "p50": 14,
+       "p90": 21
+      }
+     },
+     "4e6b9724-4c1e-43f0-909a-154d4cc4e046": {
+      "role": "cancelled",
+      "rows": 670293,
+      "keyed_directly": 389625,
+      "keyed_via_degem_nm": 27165,
+      "unkeyed": 53799,
+      "unkeyed_share": 0.0803,
+      "unkeyed_by_reason": {
+       "degem_nm_ambiguous": 10334,
+       "degem_nm_unknown": 43465
+      },
+      "unkeyed_code_patterns": [],
+      "degem_nm_placeholder": {
+       "before_2000": 189035,
+       "from_2000": 10669
+      },
+      "checked": {
+       "shnat_yitzur": {
+        "parsed_share": 1.0,
+        "unparsed_patterns": []
+       },
+       "bitul_dt": {
+        "parsed_share": 1.0,
+        "unparsed_patterns": []
+       }
+      },
+      "moed_aliya_lakvish": {
+       "filled_share": 0.1116,
+       "parsed_share": 0.0,
+       "patterns": [
+        [
+         "9999",
+         74775
+        ]
+       ]
+      },
+      "age_years": {
+       "n": 670291,
+       "p10": 5,
+       "p50": 15,
+       "p90": 21
+      }
+     },
+     "ec8cbc34-72e1-4b69-9c48-22821ba0bd6c": {
+      "role": "cancelled",
+      "rows": 499791,
+      "keyed_directly": 150563,
+      "keyed_via_degem_nm": 8742,
+      "unkeyed": 67332,
+      "unkeyed_share": 0.1347,
+      "unkeyed_by_reason": {
+       "no_tozeret_cd": 2,
+       "degem_nm_ambiguous": 4110,
+       "degem_nm_unknown": 63220
+      },
+      "unkeyed_code_patterns": [
+       [
+        "99-9 / (empty)",
+        2
+       ]
+      ],
+      "degem_nm_placeholder": {
+       "before_2000": 268506,
+       "from_2000": 4648
+      },
+      "checked": {
+       "shnat_yitzur": {
+        "parsed_share": 1.0,
+        "unparsed_patterns": []
+       },
+       "bitul_dt": {
+        "parsed_share": 1.0,
+        "unparsed_patterns": []
+       }
+      },
+      "moed_aliya_lakvish": {
+       "filled_share": 0.0031,
+       "parsed_share": 0.0,
+       "patterns": [
+        [
+         "9999",
+         1543
+        ]
+       ]
+      },
+      "age_years": {
+       "n": 498980,
+       "p10": 4,
+       "p50": 13,
+       "p90": 20
+      }
+     },
+     "053cea08-09bc-40ec-8f7a-156f0677aff3": {
+      "role": "active",
+      "rows": 4207719,
+      "keyed_directly": 4207719,
+      "keyed_via_degem_nm": 0,
+      "unkeyed": 0,
+      "unkeyed_share": 0.0,
+      "unkeyed_by_reason": {},
+      "unkeyed_code_patterns": [],
+      "degem_nm_placeholder": {
+       "before_2000": 0,
+       "from_2000": 0
+      },
+      "checked": {
+       "shnat_yitzur": {
+        "parsed_share": 1.0,
+        "unparsed_patterns": []
+       }
+      },
+      "moed_aliya_lakvish": {
+       "filled_share": 0.9446,
+       "parsed_share": 0.9446,
+       "patterns": []
+      },
+      "age_years": null
+     }
+    }
+   },
+   "licence": "Other (Open)",
+   "stated_licence": "Other (Open)",
+   "attribution": "מקור: משרד התחבורה והבטיחות בדרכים, data.gov.il — ביטולים סופיים של כלי רכב + מאגר כלי רכב פעילים, נכון ל-2026-12-03",
+   "title": "Final vehicle cancellations + the active vehicle registry",
+   "title_he": "ביטולים סופיים של כלי רכב + מאגר כלי רכב פעילים",
+   "ministry": "Ministry of Transport and Road Safety",
+   "built_at": "2026-12-03T04:51:30+00:00",
+   "run_url": "https://github.com/giladscore494/tripy/actions/runs/47038266301",
+   "build_status": "built",
+   "source": "gov_road_survival",
    "last_attempt": {
-    "at": "2026-10-09T19:38:43+00:00",
-    "status": "failed",
-    "reason": "date_unparsed",
-    "detail": "[851ecab1-0622-4dbe-a6c7-f950cf82abf9] moed_aliya_lakvish parsed 0.00% of 1218960 rows (needs >= 95%); unparsed shapes [('(empty)', 653622), ('9999', 565338)]; raw examples ['2025', '2026', '2022', '2021', '2018', '2019', '2016', '', '2008', '2020']; [4e6b9724-4c1e-43f0-909a-154d4cc4e046] moed_aliya",
-    "run_url": "https://github.com/giladscore494/tripy/actions/runs/37981588729"
+    "at": "2026-12-03T04:51:30+00:00",
+    "status": "built",
+    "run_url": "https://github.com/giladscore494/tripy/actions/runs/47038266301"
    }
   }
  }

@@ -4,55 +4,100 @@ Aggregates only (model / model-year level); no per-vehicle record is stored. Raw
 
 | dataset | status | rows | file | sha256 |
 |---|---|---|---|---|
-| road_survival | failed: date_unparsed (previous snapshot kept) | — | — | — |
-| new_car_prices | built | 101824 | new_car_prices.sqlite.gz | f2cd4060c37f |
-| recall_notices | built | 3628 | recall_notices.sqlite.gz | b86f193143a6 |
+| road_survival | built | 6617875 | road_survival.sqlite.gz | 749fd2cc0833 |
+| new_car_prices | built | 102830 | new_car_prices.sqlite.gz | b1a0bf3aa659 |
+| recall_notices | built | 3674 | recall_notices.sqlite.gz | 65c1aefbe4d7 |
 
 | dataset | resource | status | access method | file HTTP status | rows | total check |
 |---|---|---|---|---|---|---|
-| road_survival | `851ecab1-0622-4dbe-a6c7-f950cf82abf9` (cancelled) | ok | datastore_api | 302 | 1218960 | estimate_within_2pct |
+| road_survival | `851ecab1-0622-4dbe-a6c7-f950cf82abf9` (cancelled) | ok | datastore_api | 302 | 1240072 | estimate_within_2pct |
 | road_survival | `4e6b9724-4c1e-43f0-909a-154d4cc4e046` (cancelled) | ok | datastore_api | 302 | 670293 | estimate_within_2pct |
 | road_survival | `ec8cbc34-72e1-4b69-9c48-22821ba0bd6c` (cancelled) | ok | datastore_api | 302 | 499791 | estimate_within_2pct |
-| road_survival | `053cea08-09bc-40ec-8f7a-156f0677aff3` (active) | ok | datastore_api | 302 | 4187011 | estimate_within_2pct |
-| new_car_prices | `39f455bf-6db0-4926-859d-017f34eacbcb` (prices) | ok | datastore_api | 302 | 101824 | estimate_within_2pct |
-| recall_notices | `2c33523f-87aa-44ec-a736-edbb0a82975e` (recalls) | ok | datastore_api | 302 | 3628 | exact_total |
+| road_survival | `053cea08-09bc-40ec-8f7a-156f0677aff3` (active) | ok | datastore_api | 302 | 4207719 | estimate_within_2pct |
+| new_car_prices | `39f455bf-6db0-4926-859d-017f34eacbcb` (prices) | ok | datastore_api | 302 | 102830 | estimate_within_2pct |
+| recall_notices | `2c33523f-87aa-44ec-a736-edbb0a82975e` (recalls) | ok | datastore_api | 302 | 3674 | exact_total |
 
 ### road_survival — Final vehicle cancellations + the active vehicle registry
 
-- **failed**: date_unparsed ([851ecab1-0622-4dbe-a6c7-f950cf82abf9] moed_aliya_lakvish parsed 0.00% of 1218960 rows (needs >= 95%); unparsed shapes [('(empty)', 653622), ('9999', 565338)]; raw examples ['2025', '2026', '2022', '2021', '2018', '2019', '2016', '', '2008', '2020']; [4e6b9724-4c1e-43f0-909a-154d4cc4e046] moed_aliya_lakvish parsed 0.00% of 670293 rows (needs >= 95%); unparsed shapes [('(empty)', 595518), ('9999', 74775)]; raw examples ['', '2008', '2009', '2010', '2011', '2001', '2016', '2014', '2015', '2012']; [ec8cbc34-72e1-4b69-9c48-22821ba0bd6c] moed_aliya_lakvish parsed 0.00% of 499791 rows (needs >= 95%); unparsed shapes [('(empty)', 498248), ('9999', 1543)]; raw examples ['', '2008', '2009', '2000', '2003']; [053cea08-09bc-40ec-8f7a-156f0677aff3] moed_aliya_lakvish parsed 94.27% of 4187011 rows (needs >= 95%); unparsed shapes [('(empty)', 240113)]; raw examples ['']; [851ecab1-0622-4dbe-a6c7-f950cf82abf9] unkeyed 177467 of 1218960 rows (14.56%, allowed 1%); code examples [{'tozeret_cd': '1391', 'degem_cd': None}, {'tozeret_cd': '593', 'degem_cd': None}, {'tozeret_cd': '665', 'degem_cd': None}, {'tozeret_cd': '255', 'degem_cd': None}, {'tozeret_cd': '388', 'degem_cd': None}, {'tozeret_cd': '388', 'degem_cd': None}, {'tozeret_cd': '127', 'degem_cd': None}, {'tozeret_cd': '101', 'degem_cd': None}, {'tozeret_cd': '593', 'degem_cd': None}, {'tozeret_cd': '928', 'degem_cd': None}]; [4e6b9724-4c1e-43f0-909a-154d4cc4e046] unkeyed 280668 of 670293 rows (41.87%, allowed 1%); code examples [{'tozeret_cd': '0588', 'degem_cd': None}, {'tozeret_cd': '0127', 'degem_cd': None}, {'tozeret_cd': '0928', 'degem_cd': None}, {'tozeret_cd': '0590', 'degem_cd': None}, {'tozeret_cd': '0817', 'degem_cd': None}, {'tozeret_cd': '0928', 'degem_cd': None}, {'tozeret_cd': '0634', 'degem_cd': None}, {'tozeret_cd': '0817', 'degem_cd': None}, {'tozeret_cd': '0940', 'degem_cd': None}, {'tozeret_cd': '0683', 'degem_cd': None}]; [ec8cbc34-72e1-4b69-9c48-22821ba0bd6c] unkeyed 349228 of 499791 rows (69.87%, allowed 1%); code examples [{'tozeret_cd': '0300', 'degem_cd': None}, {'tozeret_cd': '0687', 'degem_cd': None}, {'tozeret_cd': '0687', 'degem_cd': None}, {'tozeret_cd': '0892', 'degem_cd': None}, {'tozeret_cd': '0994', 'degem_cd': None}, {'tozeret_cd': '0791', 'degem_cd': None}, {'tozeret_cd': '0791', 'degem_cd': None}, {'tozeret_cd': '0476', 'degem_cd': None}, {'tozeret_cd': '0791', 'degem_cd': None}, {'tozeret_cd': '0569', 'degem_cd': None}]) [resource 851ecab1-0622-4dbe-a6c7-f950cf82abf9]
-- the previous snapshot and its manifest entry are kept
+- licence as stated by the package: 'Other (Open)' (brief: 'Other (Open)')
+- resource `851ecab1-0622-4dbe-a6c7-f950cf82abf9` (cancelled): 1240072 rows via datastore_api, no file, sha256 45b3269e7d87, last modified 2026-12-03T03:35:12.849645, schema hash e4ac4bd39c0c
+  - file attempt: download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused
+  - datastore total 1240072 (estimated: True), total check estimate_within_2pct
+  - schema: `mispar_rechev | tozeret_cd | tozeret_nm | degem_cd | degem_nm | sug_rechev_cd | sug_rechev_nm | moed_aliya_lakvish | bitul_dt | misgeret | tozar_manoa | degem_manoa | mispar_manoa | mishkal_kolel | ramat_gimur | ramat_eivzur_betihuty | kvutzat_zihum | shnat_yitzur | baalut | tzeva_rechev | zmig_kidmi | zmig_ahori | sug_delek_nm | horaat_rishum | kinuy_mishari`
+- resource `4e6b9724-4c1e-43f0-909a-154d4cc4e046` (cancelled): 670293 rows via datastore_api, no file, sha256 07c83f40530d, last modified 2021-11-01T11:07:35.917770, schema hash e4ac4bd39c0c
+  - file attempt: download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused
+  - datastore total 670293 (estimated: True), total check estimate_within_2pct
+  - schema: `mispar_rechev | tozeret_cd | tozeret_nm | degem_cd | degem_nm | sug_rechev_cd | sug_rechev_nm | moed_aliya_lakvish | bitul_dt | misgeret | tozar_manoa | degem_manoa | mispar_manoa | mishkal_kolel | ramat_gimur | ramat_eivzur_betihuty | kvutzat_zihum | shnat_yitzur | baalut | tzeva_rechev | zmig_kidmi | zmig_ahori | sug_delek_nm | horaat_rishum | kinuy_mishari`
+- resource `ec8cbc34-72e1-4b69-9c48-22821ba0bd6c` (cancelled): 499791 rows via datastore_api, no file, sha256 92f5d17ab320, last modified 2023-05-02T04:26:32.042795, schema hash e4ac4bd39c0c
+  - file attempt: download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused
+  - datastore total 499791 (estimated: True), total check estimate_within_2pct
+  - schema: `mispar_rechev | tozeret_cd | tozeret_nm | degem_cd | degem_nm | sug_rechev_cd | sug_rechev_nm | moed_aliya_lakvish | bitul_dt | misgeret | tozar_manoa | degem_manoa | mispar_manoa | mishkal_kolel | ramat_gimur | ramat_eivzur_betihuty | kvutzat_zihum | shnat_yitzur | baalut | tzeva_rechev | zmig_kidmi | zmig_ahori | sug_delek_nm | horaat_rishum | kinuy_mishari`
+- resource `053cea08-09bc-40ec-8f7a-156f0677aff3` (active): 4207719 rows via datastore_api, no file, sha256 2c8031d24e90, last modified 2026-12-03T03:37:23.610988, schema hash d20462096497
+  - file attempt: download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused
+  - datastore total 4207002 (estimated: True), total check estimate_within_2pct
+  - schema: `mispar_rechev | tozeret_cd | sug_degem | tozeret_nm | degem_cd | degem_nm | ramat_gimur | ramat_eivzur_betihuty | kvutzat_zihum | shnat_yitzur | degem_manoa | mivchan_acharon_dt | tokef_dt | baalut | misgeret | tzeva_cd | tzeva_rechev | zmig_kidmi | zmig_ahori | sug_delek_nm | horaat_rishum | moed_aliya_lakvish | kinuy_mishari`
+- rows: active 4207719, finally cancelled 2410156; keyed via degem_nm 83683; still unkeyed: active 0, cancelled 208082 (by reason {'no_tozeret_cd': 2, 'degem_nm_ambiguous': 19426, 'degem_nm_unknown': 188654})
+- cohort basis **shnat_yitzur** (shnat_yitzur on the cancellation rows: 100.0 %); age in whole years = year(bitul_dt) − shnat_yitzur; reference year 2026
+- Inactive vehicles that were not finally cancelled are excluded: the cohort is active + finally cancelled vehicles of the same key.
+- rows without a model year: active 0, cancelled 0; cancellations dated before their model year (bad_dates, no age): 748
+- coverage_start (the earliest year of bitul_dt with at least 1% of the cancellation rows): 2000; a cohort of an earlier model year is withheld left_truncated (its early cancellations are missing)
+- degem_nm placeholder rows (the only candidate is degem_cd 0; keyed into no cohort, not counted toward unkeyed_rows, counted in the per-cohort guard): model years before 2000 492148, from 2000 24837; cohorts from 2000 withheld by the guard only because of placeholder rows: 73
+- cohorts 78434, with survival fields: 4942 (of which with no active vehicle left: 73); withheld: placeholder_model_code (degem_cd 0) 1627, small_cohort (< 200) 70971, left_truncated (model year < coverage_start) 326, unkeyed_cancellations (the unkeyed and placeholder cancellations of its (tozeret_cd, shnat_yitzur) over 10% of its cancellations) 567, undated_cancellations (under 95% of the cancellations with an age) 1
+- active vehicles in withheld cohorts (of 4207719 in all cohorts): placeholder_model_code 0 (0.00 %), small_cohort 996011 (23.67 %), left_truncated 2954 (0.07 %), unkeyed_cancellations 145951 (3.47 %), undated_cancellations 201 (0.00 %)
+- share of a cohort's cancellations keyed via degem_nm (cohorts with a cancellation, n 38064): p50 0.0, p90 0.0
+- sanity: share by age 10 over the cohorts of model years 2005–2014 with survival fields (n 1416): p10 0.052, p50 0.1171, p90 0.2962
 
-Per resource (dates, codes, ages):
+Per resource (counts only):
 
-| resource | role | rows | unkeyed | moed_aliya_lakvish parsed | bitul_dt parsed | age p10 / p50 / p90 (n) |
-|---|---|---|---|---|---|---|
-| `851ecab1-0622-4dbe-a6c7-f950cf82abf9` | cancelled | 1218960 | 177467 (14.56 %) | 0.00 % | 100.00 % | None / None / None (0) |
-| `4e6b9724-4c1e-43f0-909a-154d4cc4e046` | cancelled | 670293 | 280668 (41.87 %) | 0.00 % | 100.00 % | None / None / None (0) |
-| `ec8cbc34-72e1-4b69-9c48-22821ba0bd6c` | cancelled | 499791 | 349228 (69.87 %) | 0.00 % | 100.00 % | None / None / None (0) |
-| `053cea08-09bc-40ec-8f7a-156f0677aff3` | active | 4187011 | 0 (0.00 %) | 94.27 % | — | — |
-- `851ecab1-0622-4dbe-a6c7-f950cf82abf9` moed_aliya_lakvish: raw values ['2025', '2026', '2022', '2021', '2018']; unparsed shapes [('(empty)', 653622), ('9999', 565338)]
-- `851ecab1-0622-4dbe-a6c7-f950cf82abf9` bitul_dt: raw values ['2026-08-27', '2026-09-23', '2026-08-29', '2026-09-14', '2026-09-08']; unparsed shapes none
-- `851ecab1-0622-4dbe-a6c7-f950cf82abf9` unkeyed code examples: [{'tozeret_cd': '1391', 'degem_cd': None}, {'tozeret_cd': '593', 'degem_cd': None}, {'tozeret_cd': '665', 'degem_cd': None}, {'tozeret_cd': '255', 'degem_cd': None}, {'tozeret_cd': '388', 'degem_cd': None}, {'tozeret_cd': '388', 'degem_cd': None}, {'tozeret_cd': '127', 'degem_cd': None}, {'tozeret_cd': '101', 'degem_cd': None}, {'tozeret_cd': '593', 'degem_cd': None}, {'tozeret_cd': '928', 'degem_cd': None}]
-- `4e6b9724-4c1e-43f0-909a-154d4cc4e046` moed_aliya_lakvish: raw values ['2008', '2009', '2010', '2011', '2001']; unparsed shapes [('(empty)', 595518), ('9999', 74775)]
-- `4e6b9724-4c1e-43f0-909a-154d4cc4e046` bitul_dt: raw values ['2015-02-01', '2015-07-01', '2014-08-19', '2015-10-27', '2012-08-23']; unparsed shapes none
-- `4e6b9724-4c1e-43f0-909a-154d4cc4e046` unkeyed code examples: [{'tozeret_cd': '0588', 'degem_cd': None}, {'tozeret_cd': '0127', 'degem_cd': None}, {'tozeret_cd': '0928', 'degem_cd': None}, {'tozeret_cd': '0590', 'degem_cd': None}, {'tozeret_cd': '0817', 'degem_cd': None}, {'tozeret_cd': '0928', 'degem_cd': None}, {'tozeret_cd': '0634', 'degem_cd': None}, {'tozeret_cd': '0817', 'degem_cd': None}, {'tozeret_cd': '0940', 'degem_cd': None}, {'tozeret_cd': '0683', 'degem_cd': None}]
-- `ec8cbc34-72e1-4b69-9c48-22821ba0bd6c` moed_aliya_lakvish: raw values ['2008', '2009', '2000', '2003']; unparsed shapes [('(empty)', 498248), ('9999', 1543)]
-- `ec8cbc34-72e1-4b69-9c48-22821ba0bd6c` bitul_dt: raw values ['2009-06-30', '2006-09-22', '2004-07-14', '2006-04-27', '2007-06-16']; unparsed shapes none
-- `ec8cbc34-72e1-4b69-9c48-22821ba0bd6c` unkeyed code examples: [{'tozeret_cd': '0300', 'degem_cd': None}, {'tozeret_cd': '0687', 'degem_cd': None}, {'tozeret_cd': '0687', 'degem_cd': None}, {'tozeret_cd': '0892', 'degem_cd': None}, {'tozeret_cd': '0994', 'degem_cd': None}, {'tozeret_cd': '0791', 'degem_cd': None}, {'tozeret_cd': '0791', 'degem_cd': None}, {'tozeret_cd': '0476', 'degem_cd': None}, {'tozeret_cd': '0791', 'degem_cd': None}, {'tozeret_cd': '0569', 'degem_cd': None}]
-- `053cea08-09bc-40ec-8f7a-156f0677aff3` moed_aliya_lakvish: raw values ['2016-10', '2011-10', '2009-9', '2018-10', '2019-10']; unparsed shapes [('(empty)', 240113)]
+| resource | role | rows | shnat_yitzur parsed | bitul_dt parsed | moed_aliya_lakvish filled (parsed) | keyed directly | keyed via degem_nm | unkeyed: no_tozeret_cd / no_degem_cd / degem_nm_ambiguous / degem_nm_unknown | age years p10 / p50 / p90 (n) |
+|---|---|---|---|---|---|---|---|---|---|
+| `851ecab1-0622-4dbe-a6c7-f950cf82abf9` | cancelled | 1240072 | 100.00 % | 100.00 % | 46.86 % (0.00 %) | 1061218 | 47776 | 0 / 0 / 4982 / 81969 (7.01 %) | 5 / 14 / 21 (1240072) |
+| `4e6b9724-4c1e-43f0-909a-154d4cc4e046` | cancelled | 670293 | 100.00 % | 100.00 % | 11.16 % (0.00 %) | 389625 | 27165 | 0 / 0 / 10334 / 43465 (8.03 %) | 5 / 15 / 21 (670291) |
+| `ec8cbc34-72e1-4b69-9c48-22821ba0bd6c` | cancelled | 499791 | 100.00 % | 100.00 % | 0.31 % (0.00 %) | 150563 | 8742 | 2 / 0 / 4110 / 63220 (13.47 %) | 4 / 13 / 20 (498980) |
+| `053cea08-09bc-40ec-8f7a-156f0677aff3` | active | 4207719 | 100.00 % | — | 94.46 % (94.46 %) | 4207719 | 0 | 0 / 0 / 0 / 0 (0.00 %) | — |
+
+- `851ecab1-0622-4dbe-a6c7-f950cf82abf9` moed_aliya_lakvish shapes that are not a month (not used): [('9999', 581040)]
+- `4e6b9724-4c1e-43f0-909a-154d4cc4e046` moed_aliya_lakvish shapes that are not a month (not used): [('9999', 74775)]
+- `ec8cbc34-72e1-4b69-9c48-22821ba0bd6c` moed_aliya_lakvish shapes that are not a month (not used): [('9999', 1543)]
+- `ec8cbc34-72e1-4b69-9c48-22821ba0bd6c` unkeyed code shapes (tozeret_cd / degem_cd): [('99-9 / (empty)', 2)]
+
+20 largest cohorts:
+
+| tozeret_cd | degem_cd | shnat_yitzur | cohort | active | cancelled | via degem_nm | median age | share by 10 | withheld |
+|---|---|---|---|---|---|---|---|---|---|
+| 588 | 292 | 2008 | 21575 | 11074 | 10501 | 0 | 14 | 0.139 | — |
+| 588 | 431 | 2010 | 11220 | 8552 | 2668 | 0 | 12 | 0.0937 | — |
+| 1014 | 4 | 2023 | 10317 | 10146 | 171 | 0 | 2 | — | — |
+| 481 | 246 | 2021 | 10181 | 9862 | 319 | 0 | 3 | — | — |
+| 413 | 641 | 2008 | 10152 | 6431 | 3721 | 0 | 14 | 0.1095 | — |
+| 588 | 781 | 2006 | 9832 | 2561 | 7271 | 0 | 16 | 0.1482 | — |
+| 885 | 537 | 2022 | 8615 | 8278 | 337 | 0 | 2 | — | — |
+| 839 | 3 | 2014 | 8226 | 7458 | 768 | 0 | 8 | 0.0698 | — |
+| 588 | 431 | 2009 | 8165 | 6026 | 2139 | 0 | 13 | 0.0881 | — |
+| 588 | 661 | 2011 | 8088 | 6352 | 1736 | 0 | 11 | 0.0988 | — |
+| 1604 | 22 | 2026 | 8074 | 8068 | 6 | 0 | 0 | — | — |
+| 281 | 52 | 2008 | 7972 | 4641 | 3331 | 0 | 14 | 0.1178 | — |
+| 588 | 781 | 2005 | 7965 | 1321 | 6644 | 0 | 16 | 0.1421 | — |
+| 481 | 246 | 2020 | 7830 | 7532 | 298 | 0 | 4 | — | — |
+| 839 | 236 | 2021 | 7739 | 7471 | 268 | 0 | 3 | — | — |
+| 590 | 511 | 2008 | 7564 | 2421 | 5143 | 0 | 14 | 0.2011 | — |
+| 481 | 235 | 2019 | 7445 | 7056 | 389 | 0 | 5 | — | — |
+| 481 | 182 | 2018 | 7170 | 6713 | 457 | 0 | 5 | — | — |
+| 588 | 191 | 2001 | 7113 | 217 | 6896 | 0 | 17 | 0.1049 | — |
+| 1014 | 4 | 2024 | 7025 | 6966 | 59 | 0 | 1 | — | — |
 
 ### new_car_prices — New-car price list
 
 - licence as stated by the package: 'Other (Open)' (brief: 'Other (Open)')
-- resource `39f455bf-6db0-4926-859d-017f34eacbcb` (prices): 101824 rows via datastore_api, no file, sha256 e8fe1d4bccfe, last modified 2026-10-09T02:35:44.381052, schema hash b13e47f58082
+- resource `39f455bf-6db0-4926-859d-017f34eacbcb` (prices): 102830 rows via datastore_api, no file, sha256 d27e9ffd86e7, last modified 2026-12-03T03:36:08.521359, schema hash b13e47f58082
   - file attempt: download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused
-  - datastore total 101824 (estimated: True), total check estimate_within_2pct
+  - datastore total 102830 (estimated: True), total check estimate_within_2pct
   - schema: `semel_yevuan | shem_yevuan | sug_degem | tozeret_cd | tozeret_nm | degem_cd | degem_nm | shnat_yitzur | mehir | kinuy_mishari`
-- rows 101824, unkeyed (key or price not parsed) 0, of which no code key 0, keys 100869
-- keys with 1 distinct price: 99978; 2–3: 891; more than 3: 0
-- keys whose rows carry more than one kinuy_mishari: 698
-- price per model name, over the active registry's 67583 (key, kinuy_mishari) pairs whose key is in the price list: by name 67582 (100.0 %, 4185627 vehicles), by single-name key 1 (0.0 %, 91 vehicles), withheld price_model_ambiguous 0 (0.0 %, 0 vehicles)
-- join against the gov registry index (tozeret_cd|degem_cd|shnat_yitzur): 67305 matched, 33564 unmatched (66.7 %)
+- rows 102830, unkeyed (key or price not parsed) 0, of which no code key 0, keys 101868
+- keys with 1 distinct price: 100971; 2–3: 897; more than 3: 0
+- keys whose rows carry more than one kinuy_mishari: 702
+- price per model name, over the active registry's 68167 (key, kinuy_mishari) pairs whose key is in the price list: by name 68166 (100.0 %, 4206350 vehicles), by single-name key 1 (0.0 %, 90 vehicles), withheld price_model_ambiguous 0 (0.0 %, 0 vehicles)
+- join against the gov registry index (tozeret_cd|degem_cd|shnat_yitzur): 67305 matched, 34563 unmatched (66.1 %)
 
 20 multi-price keys (largest number of distinct prices first):
 
@@ -123,40 +168,40 @@ Per resource (dates, codes, ages):
 ### recall_notices — Vehicle recall notices
 
 - licence as stated by the package: 'Creative Commons Attribution' (brief: 'CC BY')
-- resource `2c33523f-87aa-44ec-a736-edbb0a82975e` (recalls): 3628 rows via datastore_api, no file, sha256 ae44430c0ae4, last modified 2026-10-09T02:35:29.070580, schema hash ca749ab5a3b6
+- resource `2c33523f-87aa-44ec-a736-edbb0a82975e` (recalls): 3674 rows via datastore_api, no file, sha256 143d908090ef, last modified 2026-12-03T03:35:51.688082, schema hash ca749ab5a3b6
   - file attempt: download: HTTP 302 from e.data.gov.il: redirect to a non-gov host accounts.google.com refused
-  - datastore total 3628 (estimated: False), total check exact_total
+  - datastore total 3674 (estimated: False), total check exact_total
   - schema: `RECALL_ID | TOZAR_CD | TOZAR_TEUR | DEGEM | SHNAT_RECALL | BUILD_BEGIN_A | BUILD_END_A | SUG_RECALL | SUG_TAKALA | TEUR_TAKALA | OFEN_TIKUN | TKINA_EU | YEVUAN_TEUR | TELEPHONE | WEBSITE`
 - registry names / catalogue models read from: road_survival (this build: the active registry), new_car_prices (this build)
-- rows 3628 (3628 distinct), recall ids 3628
-- TOZAR_CD agreement with the registry tozeret_cd (same canonical make): 0 of 84 codes = 0.0 % -> not used as a key (needs >= 98 %)
-- model map: 1075 entries; unresolved (make, DEGEM): 941
-- multi-model DEGEM split: before 341 entries / 1207 unresolved; after 1075 entries / 941 unresolved (266 DEGEM values split into 734 entries)
+- rows 3674 (3674 distinct), recall ids 3674
+- TOZAR_CD agreement with the registry tozeret_cd (same canonical make): 0 of 85 codes = 0.0 % -> not used as a key (needs >= 98 %)
+- model map: 1099 entries; unresolved (make, DEGEM): 956
+- multi-model DEGEM split: before 347 entries / 963 unresolved; after 1099 entries / 956 unresolved (7 DEGEM values split into 752 entries)
 
 Unresolved models (top 50 by notice rows):
 
 | make | TOZAR_TEUR | DEGEM | notice rows | reason |
 |---|---|---|---|---|
-| BMW | BMW | 3 | 31 | no_exact_catalogue_model |
+| BMW | BMW | 3 | 30 | no_exact_catalogue_model |
 | CHEVROLET | CHEVROLET | SILVERADO | 30 | no_exact_catalogue_model |
-| JEEP | JEEP | GRAND CHEROKEE GRAND CHEROKEE L | 18 | no_exact_catalogue_model |
-| CHRYSLER | CHRYSLER | TOWN AND COUNTRY | 14 | no_exact_catalogue_model |
-| BMW | BMW | I5 IX1 X1 X2 X5 X6 XM 5 7 | 12 | no_exact_catalogue_model |
+| RAM | RAM | 1500 | 17 | no_exact_catalogue_model |
+| JEEP | JEEP | GRAND CHEROKEE GRAND CHEROKEE L | 15 | no_exact_catalogue_model |
+| BMW | BMW | I5 IX1 X1 X2 X5 X6 XM 5 7 | 13 | no_exact_catalogue_model |
 | CHEVROLET | CHEVROLET | BOLT | 11 | no_exact_catalogue_model |
+| CHRYSLER | CHRYSLER | TOWN AND COUNTRY | 11 | no_exact_catalogue_model |
 | MAZDA | MAZDA | 3 | 11 | no_exact_catalogue_model |
 | BMW | BMW | 4 | 10 | no_exact_catalogue_model |
 | CHEVROLET | CHEVROLET | SAVANA | 10 | no_exact_catalogue_model |
-| RAM | RAM | 1500 | 10 | no_exact_catalogue_model |
 | BMW | BMW | 5 | 8 | no_exact_catalogue_model |
 | BMW | BMW | X5M X6M X5 X6 X7 XM X3 X2 X1 5 7 | 8 | no_exact_catalogue_model |
 | HYUNDAI | HYUNDAI | TUSCON | 8 | no_exact_catalogue_model |
 | MAZDA | MAZDA | 6 | 8 | no_exact_catalogue_model |
+| — | SCANIA | L P G R S | 8 | make_unresolved |
+| RAM | RAM | 2500 | 8 | no_exact_catalogue_model |
 | BMW | BMW | 5 7 | 7 | no_exact_catalogue_model |
 | BUICK | BUICK | REGAL | 7 | no_exact_catalogue_model |
 | DODGE | DODGE | DURANGO | 7 | no_exact_catalogue_model |
 | FORD | FORD | F 150 F 250 F 350 | 7 | no_exact_catalogue_model |
-| — | SCANIA | L P G R S | 7 | make_unresolved |
-| RAM | RAM | 2500 | 7 | no_exact_catalogue_model |
 | RAM | RAM | 2500 3500 | 7 | no_exact_catalogue_model |
 | VOLKSWAGEN | VOLKSWAGEN | TERAMONT CROSS SPORT | 7 | no_exact_catalogue_model |
 | BMW | BMW | 7 | 6 | no_exact_catalogue_model |
@@ -179,14 +224,14 @@ Unresolved models (top 50 by notice rows):
 | MAZDA | MAZDA | CX9 | 5 | no_exact_catalogue_model |
 | MERCEDES-BENZ | MERCEDES BENZ | GLE GLS C CLASS S CLASS SL E CLASS GLC CLS AMG GT 4 DOORS COUPE G CLASS | 5 | no_exact_catalogue_model |
 | PONTIAC | PONTIAC | SOLSTICE | 5 | no_exact_catalogue_model |
+| RAM | RAM | 2500 3500 4500 5500 | 5 | no_exact_catalogue_model |
 | TOYOTA | TOYOTA | LANDCRUISER | 5 | no_exact_catalogue_model |
 | TOYOTA | TOYOTA | LANDCRUISER LEXUS RX GX LX RC IS CAMRY SEQUOIA 4RUNNER FJ CRUSIER SIENNA AVALON HIGHLANDER RC IS | 5 | no_exact_catalogue_model |
+| BMW | BMW | 5 7 X1 X2 X5 X6 X7 XM | 4 | no_exact_catalogue_model |
 | BMW | BMW | 8 | 4 | no_exact_catalogue_model |
 | BUICK | BUICK | ENCLAVE | 4 | no_exact_catalogue_model |
 | FORD | FORD | F | 4 | no_exact_catalogue_model |
 | FORD | FORD | F 250 F 350 F 550 | 4 | no_exact_catalogue_model |
-| FORD | FORD | F 550 | 4 | no_exact_catalogue_model |
-| GMC | GMC | SAVANA | 4 | no_exact_catalogue_model |
 
 <details><summary>QA sample (datastore_search, projected)</summary>
 
